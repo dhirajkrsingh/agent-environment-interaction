@@ -63,6 +63,12 @@ The environment is everything an agent interacts with. Designing the right inter
 - [projectmesa/mesa](https://github.com/projectmesa/mesa) — Agent-based modeling framework
 - [Unity ML-Agents](https://github.com/Unity-Technologies/ml-agents) — 3D environment training
 
-## License
+## Author
 
-MIT
+Dhiraj Singh
+
+## Usage Notice
+
+This repository is shared publicly for learning and reference.
+It is made available for everyone through [VAIU Research Lab](https://vaiu.ai/Research_Lab).
+For reuse, redistribution, adaptation, or collaboration, contact Dhiraj Singh / [VAIU Research Lab](https://vaiu.ai/Research_Lab).
